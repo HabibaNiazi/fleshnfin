@@ -1,0 +1,191 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Lucida Sans Unicode';
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+  
+}
+
+/* ----- Header ----- */
+.header-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+  background: #fff;
+  border-bottom: 1px solid #ddd;
+  position: relative;
+}
+
+.logo h1 {
+  font-size: 1.8em;
+  font-weight: bold;
+  margin: 0;
+  padding: 0;
+  border: none;
+  outline: none;
+}
+
+
+/* Cart link styling */
+.cart-link {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  color: #000;
+  font-weight: 500;
+  gap: 8px;
+  transition: color 0.2s ease;
+}
+
+
+/* Cart icon styling */
+.cart-icon {
+  width: 22px;
+  height: 22px;
+  filter: brightness(0); /* Makes it black */
+  transition: transform 0.2s ease, filter 0.2s ease;
+}
+
+
+.auth-links {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+.auth-links a {
+  font-size: 1em;
+  margin-left: 20px;
+  text-transform: uppercase;
+  font-weight: bold;
+}
+
+/* Hamburger menu hidden on large screens */
+.menu-toggle {
+  display: none;
+  font-size: 1.8em;
+  cursor: pointer;
+}
+
+/* ----- Main Navigation ----- */
+.main-nav {
+  text-align: center;
+  padding: 15px 0;
+  background: #f8f8f8;
+  transition: all 0.3s ease;
+}
+
+.main-nav a {
+  font-size: 1em;
+  margin: 0 15px;
+  text-transform: uppercase;
+  font-weight: bold;
+}
+.main-nav a.active {
+  color:#555; /* highlight color */
+  font-weight: bold;
+}
+
+
+/* ----- Responsive Design ----- */
+@media (max-width: 768px) {
+  .auth-links {
+    display: none;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+
+  .main-nav {
+    display: none;
+    flex-direction: column;
+    background: #fff;
+    padding: 0;
+    border-top: 1px solid #ddd;
+  }
+
+  .main-nav.active {
+    display: flex;
+  }
+
+  /* All links inside the toggle — same design */
+  .main-nav a,
+  .main-nav .auth-links a {
+    display: block;
+    width: 100%;
+    text-align: center;
+    padding: 14px 0;
+    margin: 0;
+    border-bottom: 1px solid #eee;
+    text-transform: uppercase;
+    font-weight: bold;
+    font-size: 1em;
+    color: #000;
+    background: #fff;
+    transition: background 0.3s ease, color 0.3s ease;
+  }
+
+  /* Hover / active effect */
+  .main-nav a:hover,
+  .main-nav .auth-links a:hover {
+    background: #f2f2f2;
+    color: #333;
+  }
+
+  /* Auth links container in menu */
+  .main-nav .auth-links {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    align-items: center;
+    padding: 0;
+  }
+
+ .main-nav .auth-links .cart-link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  width: 100%;
+  padding: 14px 0;
+  text-align: center;
+  border-bottom: 1px solid #eee;
+  background: #fff;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+.main-nav .auth-links .cart-link:hover {
+  background: #f2f2f2;
+  color: #333;
+}
+
+.main-nav .auth-links .cart-icon {
+  width: 20px;
+  height: 20px;
+  filter: brightness(0);
+  vertical-align: middle;
+}
+
+
+  .main-nav .auth-links .cart-icon {
+    width: 20px;
+    height: 20px;
+    filter: brightness(0);
+  }
+   .main-nav.active {
+    position: fixed;
+    top: 60px; /* adjust based on header height */
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: #fff;
+    overflow-y: auto; /* allows menu to scroll if long */
+    z-index: 999;
+  }
+  
+}

@@ -1,0 +1,62 @@
+/* ----- Deals Banner ----- */
+.deals-banner {
+  background: #222;          /* dark background */
+  color: #fff;               /* white text */
+  text-align: center;
+  padding: 20px;
+  border-radius: 15px;       /* curved edges */
+  max-width: 1200px;         /* limit width */
+  margin: 40px auto;         /* center on page */
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.deals-content {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;           /* wrap on small screens */
+}
+
+.deals-content p {
+  font-size: 1.2em;
+  font-weight: bold;
+  margin: 0;
+}
+
+/* Banner button */
+.btn-banner {
+  display: inline-block;
+  padding: 10px 25px;
+  background: #000;           /* black button */
+  color: #fff;
+  border-radius: 30px;
+  text-transform: uppercase;
+  font-weight: bold;
+  font-size: 0.9em;
+  text-decoration: none;
+  transition: background 0.3s ease;
+}
+
+.btn-banner:hover {
+  background: #444;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .deals-content {
+    flex-direction: column;
+  }
+}
+@media (max-width: 500px) {
+    .deals-content p {
+        font-size: 0.9em;
+    }
+    .btn-banner {
+        padding: 6px 15px;
+    }
+    .deals-banner{
+      margin: 20px 5px;         /* center on page */
+    }
+}
+

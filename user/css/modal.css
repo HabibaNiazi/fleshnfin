@@ -1,0 +1,217 @@
+/* Modal Overlay */
+.modal {
+  display: none; /* Hidden by default */
+  position: fixed;
+  z-index: 1000;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.6);
+  backdrop-filter: blur(3px);
+  padding: 20px; /* small padding for smaller screens */
+  box-sizing: border-box;
+  overflow: hidden; /* prevent page scroll */
+}
+
+
+/* Modal Content Box */
+.modal-content {
+  background: #fff;
+  margin: 50px auto; /* top/bottom margin for centering */
+  padding: 20px 25px; /* reduced padding for smaller screens */
+  border-radius: 10px;
+  width: 100%;
+  max-width: 400px;
+  text-align: center;
+  position: relative;
+  box-sizing: border-box;
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+/* Close Button */
+.modal .close {
+  position: absolute;
+  right: 15px;
+  top: 15px;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+/* --- Login Modal Design --- */
+.modal-content {
+  background: #fff;
+  margin: 50px auto;
+  padding: 30px 35px;
+  border-radius: 12px;
+  max-width: 380px;
+  text-align: center;
+  box-shadow: 0 5px 25px rgba(0, 0, 0, 0.15);
+}
+
+.modal-content .logo img {
+  width: 80px;
+  margin-bottom: 10px;
+}
+
+.modal-content h2 {
+  font-size: 1.8em;
+  margin-bottom: 5px;
+  color: #222;
+}
+
+.modal-content .subtitle {
+  font-size: 0.9em;
+  color: #555;
+  margin-bottom: 20px;
+}
+
+.google-btn {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ddd;
+  background: #fff;
+  border-radius: 6px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-weight: 500;
+  transition: 0.2s;
+}
+
+.google-btn:hover {
+  background: #f9f9f9;
+}
+
+.google-btn img {
+  width: 18px;
+  height: 18px;
+}
+
+.divider {
+  display: flex;
+  align-items: center;
+  text-align: center;
+  margin: 15px 0;
+}
+
+.divider::before,
+.divider::after {
+  content: "";
+  flex: 1;
+  border-bottom: 1px solid #ddd;
+}
+
+.divider span {
+  margin: 0 10px;
+  color: #888;
+  font-size: 0.85em;
+}
+
+.modal-content input {
+  width: 100%;
+  padding: 12px;
+  margin: 8px 0;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  box-sizing: border-box;
+  font-size: 0.95em;
+}
+
+.modal-content input:focus {
+  border-color: #ff5c35;
+  outline: none;
+  box-shadow: 0 0 0 2px rgba(255, 92, 53, 0.2);
+}
+
+.forgot-password {
+  display: block;
+  text-align: right;
+  font-size: 0.85em;
+  color: #777;
+  text-decoration: none;
+  margin-top: 5px;
+}
+
+.forgot-password:hover {
+  color: #ff5c35;
+}
+
+.modal-content button[type="submit"] {
+  background: #ff5c35;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 12px;
+  width: 100%;
+  font-weight: 600;
+  font-size: 1em;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.modal-content button[type="submit"]:hover {
+  background: #ff714f;
+}
+
+.register-text {
+  margin-top: 15px;
+  font-size: 0.9em;
+  color: #444;
+}
+
+.register-text .highlight {
+  color: #ff5c35;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.register-text .highlight:hover {
+  text-decoration: underline;
+}
+
+
+/* Form Button */
+.modal button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 10px;
+  background: #222;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.modal button:hover {
+  background: #555;
+}
+
+/* Small Screens Adjustments */
+@media screen and (max-width: 480px) {
+  .modal-content {
+    margin: 30px auto; /* smaller top/bottom margin */
+    padding: 15px 20px; /* smaller padding */
+  }
+  .modal .close {
+    font-size: 20px;
+    top: 10px;
+    right: 10px;
+  }
+  .modal h2 {
+    font-size: 1.5em;
+  }
+  .modal input, .modal button {
+    padding: 10px;
+  }
+}
+
+/* Fade in animation for modal */
+@keyframes fadeIn {
+  from {opacity: 0; transform: translateY(-20px);}
+  to {opacity: 1; transform: translateY(0);}
+}
+
+
